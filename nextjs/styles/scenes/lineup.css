@@ -1,0 +1,11 @@
+/* scene:lineup: from the HTML version's <style data-8b-part="scene:lineup"> block */
+@property --lineup-heat { syntax: '<number>'; inherits: true; initial-value: 0.1; }
+@layer template.scenes {
+[data-8b-live] #lineup .lu-list > li { view-timeline: --lineup-item block; view-timeline-inset: 0; }
+[data-8b-live] #lineup .lu-list > li > .lu-face, [data-8b-live] #lineup .lu-list > li > .lu-name-box > .lu-name { animation-timeline: --lineup-item; animation-range: cover 0% cover 100%; animation-timing-function: linear; animation-fill-mode: both; transform: none; }
+[data-8b-live] #lineup .lu-list > li > .lu-face { animation-name: lineup-figure-lu-face-scale; }
+[data-8b-live] #lineup .lu-list > li > .lu-name-box > .lu-name { animation-name: lineup-h3-lu-name---heat, lineup-h3-lu-name-translate; --heat: var(--lineup-heat); }
+@keyframes lineup-figure-lu-face-scale { 0% { scale: 0.42; animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1); } 50% { scale: 1; animation-timing-function: cubic-bezier(0.3333, 0, 0.6667, 0); } 100% { scale: 0.42; } }
+@keyframes lineup-h3-lu-name---heat { 0% { --lineup-heat: 0; } 0.002% { --lineup-heat: 0.0004; animation-timing-function: cubic-bezier(0.3333, 0.6667, 0.6667, 1); } 50% { --lineup-heat: 1; animation-timing-function: cubic-bezier(0.3333, 0, 0.6667, 0.3333); } 99.998% { --lineup-heat: 0.10036; } 100% { --lineup-heat: 0.1; } }
+@keyframes lineup-h3-lu-name-translate { 0% { translate: 7% 0px; animation-timing-function: cubic-bezier(0.3333, 0.6667, 0.6667, 1); } 50% { translate: 0px 0px; animation-timing-function: cubic-bezier(0.3333, 0, 0.6667, 0.3333); } 100% { translate: -7% 0px; } }
+}

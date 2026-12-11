@@ -1,0 +1,23 @@
+/* section:food: from the HTML version's <style data-8b-part="section:food"> block */
+@layer template.sections {
+#food { overflow: clip; background: var(--color-1); padding: clamp(80px, 13svh, 150px) 0 clamp(70px, 10svh, 120px); }
+#food .fd-grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 20px; row-gap: clamp(36px, 6svh, 64px); }
+#food .fd-head { grid-column: 1 / 6; display: grid; gap: 20px; align-content: start; }
+#food .fd-wide { grid-column: 7 / -1; margin: 0; aspect-ratio: 16 / 9; overflow: hidden; }
+#food .fd-wide img { width: 100%; height: 100%; object-fit: cover; }
+#food .fd-ring { grid-column: 1 / 5; grid-row: 2; align-self: start; margin: 0; aspect-ratio: 1; max-width: 340px; border-radius: 50%; padding: 8px; border: 1px solid color-mix(in srgb, var(--color-3) 55%, transparent); }
+#food .fd-ring img { width: 100%; height: 100%; object-fit: cover; border-radius: 50%; }
+#food .fd-board { grid-column: 6 / -1; grid-row: 2; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: clamp(24px, 3vw, 48px); align-content: start; }
+#food .fd-item { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 16px; row-gap: 4px; padding: 18px 0 20px; }
+#food .fd-ko { grid-column: 1; opacity: .8; }
+#food .fd-name { grid-column: 1; }
+#food .fd-note { grid-column: 1; opacity: .85; font-size: 14px; }
+#food .fd-price { grid-column: 2; grid-row: 2; }
+#food .fd-rule { position: absolute; left: 0; right: 0; bottom: 0; height: 1px; background: color-mix(in srgb, var(--color-3) 35%, transparent); }
+@media (max-width: 860px) {
+  #food .fd-grid { grid-template-columns: minmax(0, 1fr); }
+  #food .fd-head, #food .fd-wide, #food .fd-board, #food .fd-ring { grid-column: 1; grid-row: auto; }
+  #food .fd-board { grid-template-columns: minmax(0, 1fr); }
+  #food .fd-ring { max-width: 240px; justify-self: end; }
+}
+}

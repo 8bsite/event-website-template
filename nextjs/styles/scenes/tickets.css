@@ -1,0 +1,22 @@
+/* scene:tickets: from the HTML version's <style data-8b-part="scene:tickets"> block */
+@layer template.scenes {
+[data-8b-live] #tickets .tk-passes > li { animation-fill-mode: both; transform: none; }
+@keyframes tickets-li-tk-pass-translate-d { 0% { translate: 72% 60px; } 100% { translate: 0px 0px; } }
+@keyframes tickets-li-tk-pass-translate-m { 0% { translate: var(--tickets-li-tk-pass-translate-from, -10%) 0px; } 100% { translate: 0px 0px; } }
+@keyframes tickets-li-tk-pass-rotate-d { 0% { rotate: -9deg; } 100% { rotate: 0deg; } }
+@keyframes tickets-li-tk-pass-rotate-m { 0% { rotate: var(--tickets-li-tk-pass-rotate-from, -5deg); } 100% { rotate: 0deg; } }
+@keyframes tickets-li-tk-pass-translate-2 { 0% { translate: 0px 0px; animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1); } 100% { translate: 0px 0px; } }
+@keyframes tickets-li-tk-pass-rotate-2 { 0% { rotate: 0deg; animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1); } 100% { rotate: 0deg; } }
+@keyframes tickets-li-tk-pass-translate-3 { 0% { translate: -72% 60px; } 100% { translate: 0px 0px; } }
+@keyframes tickets-li-tk-pass-rotate-3 { 0% { rotate: 9deg; } 100% { rotate: 0deg; } }
+@media (min-width: 861px) {
+  [data-8b-live] #tickets .tk-passes { view-timeline: --tickets-t1 block; view-timeline-inset: 0; }
+  [data-8b-live] #tickets .tk-passes > li { animation-timeline: --tickets-t1; animation-range: cover 5vh cover 65vh; }
+  [data-8b-live] #tickets .tk-pass--day { animation-name: tickets-li-tk-pass-translate-d, tickets-li-tk-pass-rotate-d; animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1); }
+  [data-8b-live] #tickets .tk-pass--weekend { animation-name: tickets-li-tk-pass-translate-2, tickets-li-tk-pass-rotate-2; animation-timing-function: linear; }
+  [data-8b-live] #tickets .tk-pass--pit { animation-name: tickets-li-tk-pass-translate-3, tickets-li-tk-pass-rotate-3; animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1); }
+}
+@media (max-width: 860px) {
+  [data-8b-live] #tickets .tk-passes > li { view-timeline: --tickets-item block; view-timeline-inset: 0; animation-name: tickets-li-tk-pass-translate-m, tickets-li-tk-pass-rotate-m; animation-timeline: --tickets-item; animation-range: cover 0% cover 45vh; animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1); }
+}
+}

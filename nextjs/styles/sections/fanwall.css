@@ -1,0 +1,21 @@
+/* section:fanwall: from the HTML version's <style data-8b-part="section:fanwall"> block */
+@layer template.sections {
+#fanwall { background: var(--color-4); padding: clamp(80px, 13svh, 150px) 0 clamp(80px, 12svh, 140px); }
+#fanwall .fw-head { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 20px; align-items: end; margin-bottom: clamp(40px, 7svh, 80px); }
+#fanwall .fw-head h2 { grid-column: 1 / 8; }
+#fanwall .fw-head p { grid-column: 8 / -1; max-width: 40ch; }
+#fanwall .fw-wall { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(14px, 2vw, 28px); align-items: start; }
+#fanwall .fw-item { position: relative; overflow: hidden; aspect-ratio: 3 / 4; }
+#fanwall .fw-item--round { aspect-ratio: 1; border-radius: 50%; }
+#fanwall .fw-item:nth-child(4n + 2), #fanwall .fw-item:nth-child(4n + 4) { margin-top: clamp(30px, 8svh, 90px); }
+#fanwall .fw-item img { width: 100%; height: 100%; object-fit: cover; }
+#fanwall .fw-grade { position: absolute; inset: 0; background: var(--color-2); mix-blend-mode: color; }
+#fanwall .fw-tag { margin-top: 36px; }
+@media (max-width: 860px) {
+  #fanwall .fw-head { grid-template-columns: minmax(0, 1fr); row-gap: 16px; }
+  #fanwall .fw-head h2, #fanwall .fw-head p { grid-column: 1; }
+  #fanwall .fw-wall { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  #fanwall .fw-item:nth-child(4n + 2), #fanwall .fw-item:nth-child(4n + 4) { margin-top: 0; }
+  #fanwall .fw-item:nth-child(2n) { margin-top: 40px; }
+}
+}

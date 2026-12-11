@@ -1,0 +1,19 @@
+/* scene:zones: from the HTML version's <style data-8b-part="scene:zones"> block */
+@layer template.scenes {
+[data-8b-live] { --ease-power2-inout: linear(0, 0.0001, 0.0005, 0.0017, 0.004, 0.0078, 0.0135, 0.0214, 0.032, 0.0456, 0.0625, 0.0832, 0.108, 0.1373, 0.1715, 0.2109, 0.256, 0.3071, 0.3645, 0.4287, 0.5, 0.5713, 0.6355, 0.6929, 0.744, 0.7891, 0.8285, 0.8627, 0.892, 0.9168, 0.9375, 0.9544, 0.968, 0.9786, 0.9865, 0.9922, 0.996, 0.9983, 0.9995, 0.9999, 1); }
+[data-8b-live] #zones { timeline-scope: --zones-t1; }
+[data-8b-live] #zones .zn-items { view-timeline: --zones-t1 block; view-timeline-inset: 0; }
+[data-8b-live] #zones .zn-map, [data-8b-live] #zones .zn-map > figure:nth-of-type(-n+4) { animation-timeline: --zones-t1; animation-fill-mode: both; }
+[data-8b-live] #zones .zn-map { animation-name: zones-div-zn-map-translate, zones-div-zn-map-scale; animation-range: cover 30vh cover calc(100% - 45vh); animation-timing-function: var(--ease-power2-inout); transform: none; }
+[data-8b-live] #zones .zn-map > figure:nth-of-type(-n+4) { animation-range: cover calc(2.7027% + 27.973vh) cover calc(97.2973% - 42.973vh); animation-timing-function: cubic-bezier(0.65, 0, 0.35, 1); }
+[data-8b-live] #zones .zn-map > figure:nth-of-type(2) { animation-name: zones-figure-zn-spot-opacity; }
+[data-8b-live] #zones .zn-map > figure:nth-of-type(3) { animation-name: zones-figure-zn-spot-opacity-2; }
+[data-8b-live] #zones .zn-map > figure:nth-of-type(4) { animation-name: zones-figure-zn-spot-opacity-3; }
+[data-8b-live] #zones .zn-map > figure:nth-of-type(1) { animation-name: zones-figure-zn-spot-opacity-4; }
+@keyframes zones-div-zn-map-translate { 0% { translate: 0px 0px; } 13.5135% { translate: 32.3% 32.3%; } 21.6216% { translate: 32.3% 32.3%; } 35.1351% { translate: -43.7% 36.1%; } 43.2432% { translate: -43.7% 36.1%; } 56.7568% { translate: 39.9% -45.6%; } 64.8649% { translate: 39.9% -45.6%; } 78.3784% { translate: -34.2% -38%; } 86.4865% { translate: -34.2% -38%; } 100% { translate: 0px 0px; } }
+@keyframes zones-div-zn-map-scale { 0% { scale: 1; } 13.5135% { scale: 1.9; } 21.6216% { scale: 1.9; } 35.1351% { scale: 1.9; } 43.2432% { scale: 1.9; } 56.7568% { scale: 1.9; } 64.8649% { scale: 1.9; } 78.3784% { scale: 1.9; } 86.4865% { scale: 1.9; } 100% { scale: 1; } }
+@keyframes zones-figure-zn-spot-opacity { 0% { opacity: 1; } 8.5714% { opacity: 0.35; } 22.8571% { opacity: 0.35; } 31.4286% { opacity: 1; } 45.7143% { opacity: 1; } 54.2857% { opacity: 0.35; } 68.5714% { opacity: 0.35; } 77.1429% { opacity: 0.35; } 91.4286% { opacity: 0.35; } 100% { opacity: 1; } }
+@keyframes zones-figure-zn-spot-opacity-2 { 0% { opacity: 1; } 8.5714% { opacity: 0.35; } 22.8571% { opacity: 0.35; } 31.4286% { opacity: 0.35; } 45.7143% { opacity: 0.35; } 54.2857% { opacity: 1; } 68.5714% { opacity: 1; } 77.1429% { opacity: 0.35; } 91.4286% { opacity: 0.35; } 100% { opacity: 1; } }
+@keyframes zones-figure-zn-spot-opacity-3 { 0% { opacity: 1; } 8.5714% { opacity: 0.35; } 22.8571% { opacity: 0.35; } 31.4286% { opacity: 0.35; } 45.7143% { opacity: 0.35; } 54.2857% { opacity: 0.35; } 68.5714% { opacity: 0.35; } 77.1429% { opacity: 1; } 91.4286% { opacity: 1; } 100% { opacity: 1; } }
+@keyframes zones-figure-zn-spot-opacity-4 { 0% { opacity: 1; } 8.5714% { opacity: 1; } 22.8571% { opacity: 1; } 31.4286% { opacity: 0.35; } 45.7143% { opacity: 0.35; } 54.2857% { opacity: 0.35; } 68.5714% { opacity: 0.35; } 77.1429% { opacity: 0.35; } 91.4286% { opacity: 0.35; } 100% { opacity: 1; } }
+}

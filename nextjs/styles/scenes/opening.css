@@ -1,0 +1,61 @@
+/* scene:opening: from the HTML version's <style data-8b-part="scene:opening"> block */
+@property --opening-grow { syntax: '<number>'; inherits: true; initial-value: 0; }
+@layer template.scenes {
+[data-8b-live] { --ease-power2-inout: linear(0, 0.0001, 0.0005, 0.0017, 0.004, 0.0078, 0.0135, 0.0214, 0.032, 0.0456, 0.0625, 0.0832, 0.108, 0.1373, 0.1715, 0.2109, 0.256, 0.3071, 0.3645, 0.4287, 0.5, 0.5713, 0.6355, 0.6929, 0.744, 0.7891, 0.8285, 0.8627, 0.892, 0.9168, 0.9375, 0.9544, 0.968, 0.9786, 0.9865, 0.9922, 0.996, 0.9983, 0.9995, 0.9999, 1); }
+[data-8b-live] #opening { view-timeline: --opening-t1 block; view-timeline-inset: 0; }
+[data-8b-live] #opening .op-zoom, [data-8b-live] #opening .op-word--a, [data-8b-live] #opening .op-word--c, [data-8b-live] #opening .op-word--b, [data-8b-live] #opening .op-upper, [data-8b-live] #opening .op-lower, [data-8b-live] #opening .op-veil, [data-8b-live] #opening .op-rings > li, [data-8b-live] #opening .op-rings > li > .m-ring__time, [data-8b-live] #opening .op-rings > li > .m-ring__label { animation-timeline: --opening-t1; animation-fill-mode: both; }
+[data-8b-live] #opening .op-zoom { animation-range: cover 100vh cover calc(68.9655% - 37.931vh); animation-timing-function: linear; transform: none; }
+[data-8b-live] #opening .op-word--a, [data-8b-live] #opening .op-word--c, [data-8b-live] #opening .op-word--b { animation-timing-function: cubic-bezier(0.3333, 0, 0.6667, 0.3333); }
+[data-8b-live] #opening .op-word--a { animation-name: opening-span-op-word-translate; animation-range: cover 100vh cover calc(37.931% + 24.1379vh); transform: none; }
+[data-8b-live] #opening .op-word--c { animation-name: opening-span-op-word-translate-2; animation-range: cover 100vh cover calc(37.931% + 24.1379vh); transform: none; }
+[data-8b-live] #opening .op-word--b { animation-name: opening-span-op-word-translate-3, opening-span-op-word-rotate; animation-range: cover 100vh cover calc(31.0345% + 37.931vh); transform: none; }
+[data-8b-live] #opening .op-upper { animation-name: opening-div-op-upper-translate, opening-div-op-upper-opacity; animation-range: cover 100vh cover calc(24.1379% + 51.7241vh); animation-timing-function: linear; transform: none; }
+[data-8b-live] #opening .op-lower { animation-range: cover calc(1.3793% + 97.2414vh) cover calc(22.069% + 55.8621vh); animation-timing-function: linear; transform: none; }
+[data-8b-live] #opening .op-veil { animation-name: opening-svg-op-veil-opacity, opening-svg-op-veil-visibility, opening-svg-op-veil---grow; animation-range: cover calc(17.931% + 64.1379vh) cover calc(19.3103% + 61.3793vh), cover calc(17.931% + 64.1379vh) cover calc(19.3103% + 61.3793vh), cover calc(19.3103% + 61.3793vh) cover calc(68.9655% - 37.931vh); animation-timing-function: linear, linear, var(--ease-power2-inout); --grow: var(--opening-grow); }
+[data-8b-live] #opening .op-rings > li:nth-of-type(5) { animation-range: cover calc(42.7586% + 14.4828vh) cover calc(63.4483% - 26.8966vh); }
+[data-8b-live] #opening .op-rings > li:is(:nth-of-type(4), :nth-of-type(6)) { animation-range: cover calc(47.5862% + 4.8276vh) cover calc(68.2759% - 36.5517vh); }
+[data-8b-live] #opening .op-rings > li:is(:nth-of-type(3), :nth-of-type(7)) { animation-range: cover calc(52.4138% - 4.8276vh) cover calc(73.1034% - 46.2069vh); }
+[data-8b-live] #opening .op-rings > li:is(:nth-of-type(2), :nth-of-type(8)) { animation-range: cover calc(57.2414% - 14.4828vh) cover calc(77.931% - 55.8621vh); }
+[data-8b-live] #opening .op-rings > li { animation-name: opening-li-m-ring-scale, opening-li-m-ring-opacity; animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1); transform: none; }
+[data-8b-live] #opening .op-rings > li:is(:nth-of-type(1), :nth-of-type(9)) { animation-range: cover calc(62.069% - 24.1379vh) cover calc(82.7586% - 65.5172vh); }
+[data-8b-live] #opening .op-rings > li > .m-ring__time { animation-name: opening-span-m-ring-time-translate, opening-li-m-ring-opacity; animation-range: cover calc(51.0345% + 4.1379% * var(--i) - 2.069vh - 8.2758vh * var(--i)) cover calc(64.8276% + 4.1379% * var(--i) - 29.6552vh - 8.2758vh * var(--i)); animation-timing-function: linear; transform: none; }
+[data-8b-live] #opening .op-rings > li > .m-ring__label { animation-name: opening-span-m-ring-time-translate, opening-li-m-ring-opacity; animation-range: cover calc(53.1034% + 4.138% * var(--i) - 6.2069vh - 8.2759vh * var(--i)) cover calc(66.8966% + 4.1379% * var(--i) - 33.7931vh - 8.2759vh * var(--i)); animation-timing-function: linear; transform: none; }
+@keyframes opening-div-op-zoom-scale { 0% { scale: 1; } 100% { scale: 1.18; } }
+@keyframes opening-div-op-zoom-translate-d { 0% { translate: 0px 0px; } 100% { translate: 0px 9.091%; } }
+@keyframes opening-div-op-zoom-translate-m { 0% { translate: 0px 0px; } 100% { translate: 0px 27.273%; } }
+/* The title's gradient (background-clip: text) does not paint a word that is transformed (its own stacking context),
+   so the title vanished, at rest too (a word holds translate 0). Each word paints the title's gradient itself, sized
+   to the title and offset by its place in it (scene-script:opening measures --opening-title-w/-h and each word's
+   --opening-word-x/-y), so it reads as one gradient and travels with the word; the heat flow drives --opening-heat. */
+@property --opening-heat { syntax: '<number>'; inherits: true; initial-value: 0.2; }
+[data-8b-live] #opening .op-title { background-image: none; animation-name: op-title-in, opening-heat-flow; }
+[data-8b-live] #opening .op-word {
+  background-image: linear-gradient(95deg, color-mix(in srgb, var(--color-6) 88%, transparent) 0%, color-mix(in srgb, var(--color-3) 94%, transparent) 26%, var(--color-3) 46%, color-mix(in srgb, var(--color-5) 92%, transparent) 70%, color-mix(in srgb, var(--color-2) 90%, transparent) 100%);
+  background-size: calc(var(--opening-title-w, 100%) * 1.8) var(--opening-title-h, 100%);
+  background-position: calc(-1 * var(--opening-word-x, 0px) - var(--opening-heat) * var(--opening-title-w, 0px) * 0.8) calc(-1 * var(--opening-word-y, 0px));
+  -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
+}
+@keyframes opening-heat-flow { from { --opening-heat: 0.2; } to { --opening-heat: 0.8; } }
+@keyframes opening-span-op-word-translate { 0% { translate: 0px 0px; } 100% { translate: -75% 0px; } }
+@keyframes opening-span-op-word-translate-2 { 0% { translate: 0px 0px; } 100% { translate: 55% 0px; } }
+@keyframes opening-span-op-word-translate-3 { 0% { translate: 0px 0px; } 100% { translate: 0px -160%; } }
+@keyframes opening-span-op-word-rotate { 0% { rotate: 0deg; } 100% { rotate: -8deg; } }
+@keyframes opening-div-op-upper-translate { 0% { translate: 0px 0px; } 100% { translate: 0px -22vh; } }
+@keyframes opening-div-op-upper-opacity { 0% { opacity: 1; } 100% { opacity: 0; } }
+@keyframes opening-div-op-lower-translate-d { 0% { translate: 0px 0px; } 100% { translate: 0px -142.222%; } }
+@keyframes opening-div-op-lower-translate-m { 0% { translate: 0px 0px; } 100% { translate: 0px -12vh; } }
+@keyframes opening-svg-op-veil-opacity { 0% { opacity: 0; } 0.005% { opacity: 0.005; } 99.995% { opacity: 0.995; } 100% { opacity: 1; } }
+@keyframes opening-svg-op-veil-visibility { 0% { visibility: hidden; } 0.005% { visibility: visible; } 100% { visibility: visible; } }
+@keyframes opening-svg-op-veil---grow { 0% { --opening-grow: 1; } 100% { --opening-grow: 0; } }
+@keyframes opening-li-m-ring-scale { 0% { scale: 0.35; } 100% { scale: 1; } }
+@keyframes opening-li-m-ring-opacity { 0% { opacity: 0; } 100% { opacity: 1; } }
+@keyframes opening-span-m-ring-time-translate { 0% { translate: 0px 14px; } 100% { translate: 0px 0px; } }
+@media (min-width: 861px) {
+  [data-8b-live] #opening .op-zoom { animation-name: opening-div-op-zoom-scale, opening-div-op-zoom-translate-d; }
+  [data-8b-live] #opening .op-lower { animation-name: opening-div-op-lower-translate-d, opening-div-op-upper-opacity; }
+}
+@media (max-width: 860px) {
+  [data-8b-live] #opening .op-zoom { animation-name: opening-div-op-zoom-scale, opening-div-op-zoom-translate-m; }
+  [data-8b-live] #opening .op-lower { animation-name: opening-div-op-lower-translate-m, opening-div-op-upper-opacity; }
+}
+}

@@ -1,0 +1,27 @@
+/* section:tickets: from the HTML version's <style data-8b-part="section:tickets"> block */
+@layer template.sections {
+#tickets { padding: clamp(80px, 13svh, 150px) 0 clamp(80px, 12svh, 140px); overflow: clip; }
+#tickets .tk-head .m-text-3 { color: var(--color-4); background-image: none; -webkit-text-fill-color: currentColor; }
+#tickets .tk-head { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 20px; align-items: end; margin-bottom: clamp(40px, 7svh, 80px); }
+#tickets .tk-head h2 { grid-column: 1 / 8; }
+#tickets .tk-head p { grid-column: 8 / -1; max-width: 40ch; }
+#tickets .tk-passes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(16px, 2vw, 28px); }
+#tickets .tk-pass { display: grid; grid-template-rows: auto 1fr auto; gap: 26px; padding: 28px 26px 26px; border-radius: 22px; color: var(--color-3); min-height: 520px; }
+#tickets .tk-pass--day { background: var(--color-2); }
+#tickets .tk-pass--weekend { background: var(--color-1); }
+#tickets .tk-pass--pit { background: var(--color-4); }
+#tickets .tk-pass :focus-visible { outline-color: var(--color-3); }
+#tickets .tk-top { display: grid; gap: 18px; justify-items: start; }
+#tickets .tk-name { font-size: clamp(40px, 4.4vw, 64px); }
+#tickets .tk-list { display: grid; align-content: start; border-top: 1px solid color-mix(in srgb, var(--color-3) 35%, transparent); }
+#tickets .tk-list li { padding: 11px 0; border-bottom: 1px solid color-mix(in srgb, var(--color-3) 35%, transparent); }
+#tickets .tk-stub { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-top: 22px; border-top: 2px dashed color-mix(in srgb, var(--color-3) 55%, transparent); }
+#tickets .tk-price { font-size: clamp(34px, 3vw, 44px); font-weight: 500; letter-spacing: -.03em; line-height: 1; }
+#tickets .tk-note { margin-top: 26px; color: var(--color-4); }
+@media (max-width: 860px) {
+  #tickets .tk-head { grid-template-columns: minmax(0, 1fr); row-gap: 16px; }
+  #tickets .tk-head h2, #tickets .tk-head p { grid-column: 1; }
+  #tickets .tk-passes { grid-template-columns: minmax(0, 1fr); }
+  #tickets .tk-pass { min-height: 0; }
+}
+}

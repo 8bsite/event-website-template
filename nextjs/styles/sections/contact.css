@@ -1,0 +1,22 @@
+/* section:contact: from the HTML version's <style data-8b-part="section:contact"> block */
+@layer template.sections {
+#contact { position: relative; background: var(--color-2); padding: clamp(90px, 14svh, 160px) 0; overflow: clip; }
+#contact .ct-rings { position: absolute; left: 70%; top: 50%; width: 0; height: 0; pointer-events: none; }
+#contact .ct-rings span { position: absolute; left: 0; top: 0; width: var(--d); aspect-ratio: 1; margin: calc(var(--d) / -2) 0 0 calc(var(--d) / -2); border-radius: 50%; border: 1px solid color-mix(in srgb, var(--color-3) 45%, transparent); }
+#contact .ct-rings span:nth-child(1) { --d: 26vmax; }
+#contact .ct-rings span:nth-child(2) { --d: 46vmax; }
+#contact .ct-rings span:nth-child(3) { --d: 66vmax; }
+#contact .ct-rings span:nth-child(4) { --d: 86vmax; }
+#contact .ct-grid { position: relative; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 20px; row-gap: 40px; }
+#contact h2 { grid-column: 1 / 8; }
+#contact .ct-mail { grid-column: 1 / -1; justify-self: start; font-size: clamp(30px, 4.6vw, 70px); font-weight: 500; letter-spacing: -.035em; line-height: 1.1; padding-bottom: 6px; background-size: 300% 2px; }
+#contact .ct-list { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 28px 20px; }
+#contact .ct-list > div { display: grid; gap: 8px; align-content: start; padding-top: 14px; border-top: 1px solid color-mix(in srgb, var(--color-3) 45%, transparent); }
+#contact .ct-list dt { opacity: .85; }
+@media (max-width: 860px) {
+  #contact .ct-rings { left: 85%; top: 30%; }
+  #contact h2 { grid-column: 1 / -1; }
+  #contact .ct-mail { font-size: clamp(24px, 7.4vw, 34px); }
+  #contact .ct-list { grid-template-columns: minmax(0, 1fr); }
+}
+}

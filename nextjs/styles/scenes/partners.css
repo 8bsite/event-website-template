@@ -1,0 +1,10 @@
+/* scene:partners: from the HTML version's <style data-8b-part="scene:partners"> block */
+@layer template.scenes {
+[data-8b-live] #partners { view-timeline: --partners-t1 block; view-timeline-inset: 0; }
+[data-8b-live] #partners .pt-man, [data-8b-live] #partners .pt-cols > li > .pt-pane { animation-timeline: --partners-t1; animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1); animation-fill-mode: both; }
+[data-8b-live] #partners .pt-man { animation-name: partners-figure-pt-man-translate, partners-figure-pt-man-scale; animation-range: cover 15vh cover calc(83.3333% - 80.8333vh); transform: none; }
+[data-8b-live] #partners .pt-cols > li > .pt-pane { animation-name: partners-div-pt-pane-clippath; animation-range: cover calc(16.6667% + 12.5% * var(--i) - 4.1667vh - 14.375vh * var(--i)) cover calc(62.5% + 12.5% * var(--i) - 56.875vh - 14.375vh * var(--i)); }
+@keyframes partners-figure-pt-man-translate { 0% { translate: 0px 24%; } 100% { translate: 0px 0px; } }
+@keyframes partners-figure-pt-man-scale { 0% { scale: 1.08; } 100% { scale: 1; } }
+@keyframes partners-div-pt-pane-clippath { 0% { clip-path: inset(100% 0% 0%); } 100% { clip-path: inset(0%); } }
+}

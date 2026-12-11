@@ -1,0 +1,8 @@
+/* section:footer: from the HTML version's <style data-8b-part="section:footer"> block */
+@layer template.sections {
+#footer { background: var(--color-4); padding: 72px var(--space-2) 28px; margin-bottom: 0; }
+#footer .ft-mark { font-size: min(30vw, calc((100vw - 2 * var(--space-1) - 2 * var(--space-2)) / (var(--len) * .65))); white-space: nowrap; }
+#footer .ft-row { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 18px 32px; margin-top: 40px; padding-top: 22px; border-top: 1px solid color-mix(in srgb, var(--color-3) 25%, transparent); }
+#footer .ft-links { display: flex; flex-wrap: wrap; gap: 10px 24px; }
+#footer small { opacity: .75; }
+}

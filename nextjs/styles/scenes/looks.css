@@ -1,0 +1,25 @@
+/* scene:looks: from the HTML version's <style data-8b-part="scene:looks"> block */
+@layer template.scenes {
+@media (prefers-reduced-motion: no-preference) {
+  [data-8b-live] #looks .lk-scroll { height: 270svh; }
+  [data-8b-live] #looks .lk-viewport { position: sticky; top: 0; height: 100svh; overflow: hidden; display: flex; align-items: center; }
+  [data-8b-live] #looks .lk-track { display: flex; gap: 0; width: max-content; }
+  [data-8b-live] #looks .lk-panel { width: calc(100vw - 2 * var(--space-1)); flex: none; }
+  [data-8b-live] #looks .lk-photo { max-height: 72svh; }
+}
+@media (prefers-reduced-motion: no-preference) and (max-width: 860px) {
+  [data-8b-live] #looks .lk-viewport { align-items: flex-start; padding-top: 70px; }
+  [data-8b-live] #looks .lk-photo { height: 46svh; width: auto; justify-self: start; }
+}
+}
+@layer template.scenes {
+[data-8b-live] #looks .lk-scroll { view-timeline: --looks-t1 block; view-timeline-inset: 0; }
+[data-8b-live] #looks .lk-track > li > .lk-photo { animation-name: looks-figure-lk-photo-clippath; animation-timeline: --looks-t1; animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1); animation-fill-mode: both; }
+[data-8b-live] #looks .lk-track > li:nth-of-type(1) > .lk-photo { animation-range: cover 0% cover calc(37.037% - 37.037vh); }
+[data-8b-live] #looks .lk-track { animation-timeline: --looks-t1; animation-range: cover calc(37.037% - 37.037vh) cover calc(100% - 100vh); animation-timing-function: linear; animation-fill-mode: both; transform: none; }
+[data-8b-live] #looks .lk-track > li:nth-of-type(2) > .lk-photo { animation-range: cover calc(46.2963% - 46.2963vh) cover calc(68.5185% - 68.5185vh); }
+[data-8b-live] #looks .lk-track > li:nth-of-type(3) > .lk-photo { animation-range: cover calc(77.7778% - 77.7778vh) cover calc(100% - 100vh); }
+@keyframes looks-figure-lk-photo-clippath { 0% { clip-path: circle(10% at 50% 42%); } 100% { clip-path: circle(80% at 50% 42%); } }
+[data-8b-live] #looks .lk-track { animation-name: looks-ol-lk-track-translate; }
+@keyframes looks-ol-lk-track-translate { 0% { translate: 0px 0px; } 100% { translate: calc(-1 * var(--looks-travel, 0px)) 0px; } }
+}

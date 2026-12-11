@@ -1,0 +1,26 @@
+/* section:zones: from the HTML version's <style data-8b-part="section:zones"> block */
+@layer template.sections {
+#zones { background: var(--color-2); padding: clamp(80px, 13svh, 150px) 0 clamp(70px, 10svh, 120px); }
+#zones .zn-head { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 20px; align-items: end; margin-bottom: clamp(36px, 6svh, 70px); }
+#zones .zn-head h2 { grid-column: 1 / 8; }
+#zones .zn-head p { grid-column: 8 / -1; max-width: 40ch; }
+#zones .zn-grid { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); column-gap: clamp(28px, 4vw, 72px); }
+#zones .zn-plan { position: sticky; top: calc(50svh - min(100%, 74svh) / 2 + 24px); width: min(100%, 74svh); aspect-ratio: 1; margin-inline: auto; border-radius: 50%; overflow: hidden; border: 1px solid color-mix(in srgb, var(--color-3) 55%, transparent); background: var(--color-1); }
+#zones .zn-map { position: absolute; inset: 0; }
+#zones .zn-hall { position: absolute; inset: 15%; border: 1px dashed color-mix(in srgb, var(--color-3) 40%, transparent); border-radius: 24px; }
+#zones .zn-spot { position: absolute; left: var(--x); top: var(--y); width: var(--s); aspect-ratio: 1; margin: calc(var(--s) / -2) 0 0 calc(var(--s) / -2); }
+#zones .zn-spot img { width: 100%; height: 100%; object-fit: cover; border-radius: 50%; border: 5px solid var(--color-1); outline: 1px solid color-mix(in srgb, var(--color-3) 70%, transparent); }
+#zones .zn-spot figcaption { position: absolute; left: 50%; bottom: -6px; translate: -50% 0; background: var(--color-1); }
+#zones .zn-items { border-top: 1px solid color-mix(in srgb, var(--color-3) 40%, transparent); }
+#zones .zn-item { min-height: 62svh; display: grid; align-content: center; gap: 14px; padding-block: 40px; border-bottom: 1px solid color-mix(in srgb, var(--color-3) 40%, transparent); }
+#zones .zn-item p { max-width: 38ch; }
+#zones .zn-item .m-badge { justify-self: start; }
+@media (max-width: 860px) {
+  #zones .zn-head { grid-template-columns: minmax(0, 1fr); row-gap: 16px; }
+  #zones .zn-head h2, #zones .zn-head p { grid-column: 1; }
+  #zones .zn-grid { grid-template-columns: minmax(0, 1fr); }
+  #zones .zn-plan-col { position: sticky; top: 56px; z-index: 2; background: var(--color-2); padding-block: 12px; }
+  #zones .zn-plan { position: relative; top: auto; width: min(100%, 42svh); }
+  #zones .zn-item { min-height: 46svh; }
+}
+}

@@ -1,0 +1,42 @@
+/* section:battle: from the HTML version's <style data-8b-part="section:battle"> block */
+@layer template.sections {
+#battle { background: var(--color-4); }
+#battle .bt-stage { position: sticky; top: 0; height: 100svh; min-height: 620px; overflow: hidden; --split: 50%; }
+#battle .bt-side { position: absolute; top: 0; bottom: 0; width: 76%; margin: 0; overflow: hidden; }
+#battle .bt-side img { width: 100%; height: 100%; object-fit: cover; filter: grayscale(1) contrast(1.15); }
+#battle .bt-side::after { content: ""; position: absolute; inset: 0; mix-blend-mode: multiply; }
+#battle .bt-side--a { left: 0; clip-path: inset(0 calc(100% - var(--split) / .76) 0 0); }
+#battle .bt-side--a::after { background: var(--color-2); }
+#battle .bt-side--a img { object-position: 62% 40%; }
+#battle .bt-side--b { right: 0; clip-path: inset(0 0 0 calc((var(--split) - 24%) / .76)); }
+#battle .bt-side--b::after { background: var(--color-5); }
+#battle .bt-side--b img { object-position: 45% 50%; }
+#battle .bt-shade { position: absolute; inset: 0; background: linear-gradient(180deg, color-mix(in srgb, var(--color-4) 72%, transparent) 0%, transparent 38%, transparent 60%, color-mix(in srgb, var(--color-4) 70%, transparent) 100%); }
+#battle .bt-line { position: absolute; inset: 0; translate: calc(var(--split) - 50%) 0; pointer-events: none; }
+#battle .bt-line::before { content: ""; position: absolute; top: 0; bottom: 0; left: 50%; width: 2px; margin-left: -1px; background: var(--color-3); }
+#battle .bt-vs { position: absolute; left: 50%; top: 50%; width: 76px; height: 76px; margin: -38px 0 0 -38px; display: grid; place-items: center; border-radius: 50%; border: 1px solid var(--color-3); background: var(--color-4); font-size: 18px; font-weight: 600; letter-spacing: .04em; }
+#battle .bt-copy { position: absolute; inset: 0; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); grid-template-rows: auto 1fr auto; column-gap: 20px; padding: calc(60px + 5svh) var(--space-2) 5svh; }
+#battle .bt-intro { grid-column: 1 / 6; display: grid; gap: 16px; align-content: start; justify-items: start; }
+#battle .bt-intro p { max-width: 34ch; }
+#battle .bt-rounds { grid-column: 8 / -1; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); align-self: start; border-top: 1px solid color-mix(in srgb, var(--color-3) 45%, transparent); }
+#battle .bt-round { display: grid; gap: 4px; padding-top: 12px; }
+#battle .bt-round span:last-child { font-size: clamp(18px, 1.6vw, 22px); font-weight: 500; }
+#battle .bt-name { grid-row: 3; display: grid; gap: 6px; align-self: end; }
+#battle .bt-name--a { grid-column: 1 / 7; justify-items: start; transform-origin: 0% 100%; }
+#battle .bt-name--b { grid-column: 7 / -1; justify-items: end; text-align: right; transform-origin: 100% 100%; }
+#battle .bt-crew { font-size: clamp(44px, 7.4vw, 116px); line-height: .86; }
+#battle .bt-enter { justify-self: start; font-size: 15px; }
+@media (max-width: 860px) {
+  #battle .bt-side { top: auto; bottom: auto; left: 0; right: 0; width: auto; height: 76%; }
+  #battle .bt-side--a { top: 0; clip-path: inset(0 0 calc(100% - var(--split) / .76) 0); }
+  #battle .bt-side--b { bottom: 0; clip-path: inset(calc((var(--split) - 24%) / .76) 0 0 0); }
+  #battle .bt-line { translate: 0 calc(var(--split) - 50%); }
+  #battle .bt-line::before { top: 50%; bottom: auto; left: 0; right: 0; width: auto; height: 2px; margin: -1px 0 0; }
+  #battle .bt-vs { left: auto; right: 20px; width: 60px; height: 60px; margin: -30px 0 0; font-size: 15px; }
+  #battle .bt-copy { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto auto 1fr auto; padding: calc(56px + 3svh) var(--space-2) 3svh; row-gap: 18px; }
+  #battle .bt-intro, #battle .bt-rounds { grid-column: 1; }
+  #battle .bt-name--a { grid-column: 1; grid-row: 3; align-self: center; margin-top: 10svh; }
+  #battle .bt-name--b { grid-column: 1; grid-row: 4; justify-items: start; text-align: left; transform-origin: 0% 100%; margin-bottom: 40px; }
+  #battle .bt-crew { font-size: clamp(44px, 14vw, 64px); }
+}
+}

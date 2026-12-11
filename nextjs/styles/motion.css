@@ -1,0 +1,19 @@
+/* motion: from the HTML version's <style data-8b-part="motion"> block */
+@property --motion-heat-v { syntax: '<number>'; inherits: true; initial-value: 1; }
+@layer template.scenes {
+[data-8b-live] { --ease-power3-out: linear(0, 0.0963, 0.1855, 0.2679, 0.3439, 0.4138, 0.478, 0.5367, 0.5904, 0.6392, 0.6836, 0.7237, 0.7599, 0.7924, 0.8215, 0.8474, 0.8704, 0.8907, 0.9085, 0.924, 0.9375, 0.9491, 0.959, 0.9674, 0.9744, 0.9802, 0.985, 0.9888, 0.9919, 0.9943, 0.9961, 0.9974, 0.9984, 0.9991, 0.9995, 0.9998, 0.9999, 1, 1, 1, 1); }
+[data-8b-live] [data-8b-motion~="heat"] { view-timeline: --motion-heat block; view-timeline-inset: 0; animation-name: motion-heat---heat; animation-timeline: --motion-heat; animation-range: cover 5vh cover 45vh; animation-timing-function: linear; animation-fill-mode: both; --heat: var(--motion-heat-v); }
+[data-8b-live] [data-8b-motion~="rise"]:not(:has(> *)), [data-8b-live] [data-8b-motion~="rise"] > * { animation-name: motion-rise-y, motion-rise-opacity; animation-duration: 0.8s; animation-delay: calc(var(--i, 0) * 0.09s); animation-timing-function: var(--ease-power3-out); animation-fill-mode: both; animation-play-state: paused; }
+[data-8b-live] [data-8b-motion~="rise"]:not(:has(> *)) { animation-delay: 0s; }
+[data-8b-live] [data-8b-motion~="rise"] [data-rule] { animation-name: motion-rise-rule; animation-duration: 1s; animation-delay: calc(var(--i, 0) * 0.09s); animation-timing-function: cubic-bezier(0.65, 0, 0.35, 1); animation-fill-mode: both; animation-play-state: paused; transform-origin: 0% 50%; }
+[data-8b-live] [data-8b-motion~="rise"].is-in:not(:has(> *)), [data-8b-live] [data-8b-motion~="rise"].is-in > *, [data-8b-live] [data-8b-motion~="rise"].is-in [data-rule] { animation-play-state: running; }
+[data-8b-live] [data-8b-motion~="ringdraw"] { animation-name: motion-ringdraw-scale, motion-ringdraw-rotate, motion-ringdraw-opacity; animation-duration: 0.9s; animation-delay: 0s; animation-timing-function: cubic-bezier(0.25, 1, 0.5, 1), var(--ease-power3-out), cubic-bezier(0.25, 1, 0.5, 1); animation-fill-mode: both; animation-play-state: paused; transform: none; }
+[data-8b-live] [data-8b-motion~="ringdraw"].is-in { animation-play-state: running; }
+@keyframes motion-heat---heat { 0% { --motion-heat-v: 0; } 100% { --motion-heat-v: 1; } }
+@keyframes motion-rise-y { 0% { translate: 0px 34px; } 100% { translate: 0px 0px; } }
+@keyframes motion-rise-opacity { 0% { opacity: 0; } 100% { opacity: 1; } }
+@keyframes motion-rise-rule { 0% { scale: 0 1; } 100% { scale: 1 1; } }
+@keyframes motion-ringdraw-scale { 0% { scale: 1.35; } 100% { scale: 1; } }
+@keyframes motion-ringdraw-rotate { 0% { rotate: -70deg; } 100% { rotate: 0deg; } }
+@keyframes motion-ringdraw-opacity { 0% { opacity: 0; } 100% { opacity: 1; } }
+}

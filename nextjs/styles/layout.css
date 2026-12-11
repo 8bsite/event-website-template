@@ -1,0 +1,6 @@
+/* layout: from the HTML version's <style data-8b-part="layout"> block */
+@layer template.layout {
+.slide { position: relative; margin: 0 var(--space-1) var(--space-1); }
+.slide--light { background: var(--color-3); color: var(--color-4); }
+.wrap { padding-inline: var(--space-2); }
+}

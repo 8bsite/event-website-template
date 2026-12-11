@@ -1,0 +1,18 @@
+/* scene:contact: from the HTML version's <style data-8b-part="scene:contact"> block */
+@property --contact-heat { syntax: '<number>'; inherits: true; initial-value: 1; }
+@layer template.scenes {
+[data-8b-live] #contact { view-timeline: --contact-t1 block; view-timeline-inset: 0; }
+[data-8b-live] #contact .ct-rings > span:nth-of-type(-n+4), [data-8b-live] #contact-title { animation-timeline: --contact-t1; animation-fill-mode: both; }
+[data-8b-live] #contact .ct-rings > span:nth-of-type(-n+4) { animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1); transform: none; }
+[data-8b-live] #contact .ct-rings > span:nth-of-type(1) { animation-name: contact-div-ct-rings-span-scale, contact-div-ct-rings-span-opacity; animation-range: cover 0% cover 39.604%; }
+[data-8b-live] #contact .ct-rings > span:nth-of-type(2) { animation-name: contact-div-ct-rings-span-scale-2, contact-div-ct-rings-span-opacity; animation-range: cover 3.4653% cover 43.0693%; }
+[data-8b-live] #contact .ct-rings > span:nth-of-type(3) { animation-name: contact-div-ct-rings-span-scale-3, contact-div-ct-rings-span-opacity; animation-range: cover 6.9307% cover 46.5347%; }
+[data-8b-live] #contact .ct-rings > span:nth-of-type(4) { animation-name: contact-div-ct-rings-span-scale-4, contact-div-ct-rings-span-opacity; animation-range: cover 10.396% cover 50%; }
+[data-8b-live] #contact-title { animation-name: contact-contact-title---heat; animation-range: cover 9.901% cover 44.5545%; animation-timing-function: linear; --heat: var(--contact-heat); }
+@keyframes contact-div-ct-rings-span-scale { 0% { scale: 0.15; } 100% { scale: 1; } }
+@keyframes contact-div-ct-rings-span-opacity { 0% { opacity: 0; } 100% { opacity: 1; } }
+@keyframes contact-div-ct-rings-span-scale-2 { 0% { scale: 0.27; } 100% { scale: 1; } }
+@keyframes contact-div-ct-rings-span-scale-3 { 0% { scale: 0.39; } 100% { scale: 1; } }
+@keyframes contact-div-ct-rings-span-scale-4 { 0% { scale: 0.51; } 100% { scale: 1; } }
+@keyframes contact-contact-title---heat { 0% { --contact-heat: 0; } 0.002% { --contact-heat: 0.000143; } 100% { --contact-heat: 1; } }
+}

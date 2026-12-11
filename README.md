@@ -64,7 +64,7 @@ No agent? Click **[Use this template](https://github.com/new?template_name=event
 No. There is no form and no checkout. The three Choose buttons scroll to the contact block and Tickets and Get tickets scroll to the passes, so point them at your ticket shop. Enter your crew and Request the partner deck open email drafts to demo addresses: swap in a sign-up link or a real mailbox. A form you add later needs a service such as Formspree or Netlify Forms.
 
 **Is there a live event website example I can look at first?**  
-Yes. The live demo is a complete example: a two-day K-culture festival in Rotterdam. Every date, act, price and contact in it is invented. The same file sits in the GitHub repository, where [Use this template makes you a copy](https://8b.com/templates/github/).
+Yes. The live demo is a complete example: a two-day K-culture festival in Rotterdam. Every date, act, price and contact in it is invented. The same file sits in the GitHub repository, a [free GitHub website template](https://8b.com/templates/github/), where Use this template makes you a copy.
 
 **What in the demo is invented and must be replaced?**  
 All of it. Dates, venue, address, tram lines, act names, set times, prices, entry and refund rules, visitor figures, email addresses and the phone number are made up, and AGENTS.md lists them. The photo wall is static and nothing collects tagged photos, so reword that paragraph and its caption, or connect a feed.
@@ -76,6 +76,15 @@ The right base is an event that runs a day or a weekend with several things happ
 ## Before you publish
 
 - Replace what is marked `data-8b-placeholder` (social preview image, favicon, email, phone, social) and the invented demo facts; [AGENTS.md](AGENTS.md) lists them.
+
+## Next.js version
+
+The same page as a Next.js 16 project (React 19, TypeScript, Tailwind CSS v4 set up, static export) is in [`nextjs/`](nextjs/), with its own README.md and AGENTS.md:
+
+```bash
+npx degit 8bsite/event-website-template/nextjs my-site
+cd my-site && npm install && npm run dev
+```
 
 ## Tech
 

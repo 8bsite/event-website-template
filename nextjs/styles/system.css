@@ -1,0 +1,103 @@
+/* system: from the HTML version's <style data-8b-part="system"> block */
+@layer template.atoms {
+.m-text { font-family: var(--font-1); font-size: clamp(15px, 1.05vw, 17px); font-weight: 400; line-height: 1.5; letter-spacing: 0; text-transform: none; font-style: normal; }
+
+.m-text-2 {
+  font-family: var(--font-1); font-weight: 600; line-height: .84; letter-spacing: -.055em; text-transform: uppercase; font-style: normal;
+  --heat: 1;
+  color: var(--color-3);
+  background-image: linear-gradient(100deg, color-mix(in srgb, var(--color-3) 30%, transparent) 0 22%, var(--color-3) 44% 84%, color-mix(in srgb, var(--color-5) 60%, var(--color-3)) 97% 100%);
+  background-size: 300% 100%; background-position: calc(var(--heat) * 100%) 0;
+  -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
+}
+
+.m-text-3 {
+  font-family: var(--font-1); font-size: clamp(40px, 6.2vw, 96px); font-weight: 500; line-height: .9; letter-spacing: -.045em; text-transform: uppercase; font-style: normal;
+  --heat: 1;
+  color: var(--color-3);
+  background-image: linear-gradient(100deg, color-mix(in srgb, var(--color-3) 30%, transparent) 0 22%, var(--color-3) 44% 84%, color-mix(in srgb, var(--color-5) 60%, var(--color-3)) 97% 100%);
+  background-size: 300% 100%; background-position: calc(var(--heat) * 100%) 0;
+  -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
+}
+
+.m-text-4 { font-family: var(--font-1); font-size: 13px; font-weight: 500; line-height: 1.3; letter-spacing: .01em; text-transform: none; font-style: normal; }
+
+.m-text-5 { font-family: var(--font-1); font-size: clamp(17px, 1.45vw, 21px); font-weight: 400; line-height: 1.35; letter-spacing: -.005em; text-transform: none; font-style: normal; }
+
+.m-text-6 { font-family: var(--font-1); font-size: clamp(21px, 2vw, 28px); font-weight: 500; line-height: 1.05; letter-spacing: -.02em; text-transform: none; font-style: normal; }
+
+.m-btn {
+  position: relative; display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 24px;
+  border: 0; border-radius: var(--radius-1); cursor: pointer; text-decoration: none;
+  font-family: var(--font-1); font-size: 15px; font-weight: 500; line-height: 1; letter-spacing: .005em;
+  color: var(--color-1);
+  background-color: var(--color-3);
+}
+.m-btn::before { content: ""; position: absolute; inset: 0; border-radius: inherit; opacity: 0; pointer-events: none;
+  background-image: linear-gradient(100deg, var(--color-3) 0 40%, color-mix(in srgb, var(--color-5) 40%, var(--color-3)) 70%, var(--color-3) 100%);
+  background-size: 250% 100%; background-position: 0 0;
+  transition: background-position .6s cubic-bezier(.2,.7,.2,1), opacity .2s; }
+.m-btn::after { content: ""; position: absolute; inset: -9px; border: 1px solid currentColor; border-radius: inherit; opacity: 0; transition: inset .45s cubic-bezier(.2,.7,.2,1), opacity .3s; pointer-events: none; }
+.m-btn > .m-btn__label { position: relative; }
+@media (hover: hover) {
+  .m-btn:hover::before { opacity: 1; background-position: 100% 0; }
+  .m-btn:hover::after { inset: -4px; opacity: .55; }
+}
+.m-btn::after { color: var(--color-3); }
+
+.m-btn-2 {
+  position: relative; display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 24px;
+  border: 1px solid currentColor; border-radius: var(--radius-1); cursor: pointer; text-decoration: none;
+  font-family: var(--font-1); font-size: 15px; font-weight: 500; line-height: 1; letter-spacing: .005em;
+  color: var(--color-3); background-color: transparent;
+}
+.m-btn-2::before { content: ""; position: absolute; inset: 0; border-radius: inherit; opacity: 0; pointer-events: none;
+  background-image: linear-gradient(100deg, transparent 0 40%, color-mix(in srgb, var(--color-3) 22%, transparent) 70%, color-mix(in srgb, var(--color-3) 14%, transparent) 100%);
+  background-size: 250% 100%; background-position: 0 0;
+  transition: background-position .6s cubic-bezier(.2,.7,.2,1), opacity .2s; }
+.m-btn-2::after { content: ""; position: absolute; inset: -9px; border: 1px solid currentColor; border-radius: inherit; opacity: 0; transition: inset .45s cubic-bezier(.2,.7,.2,1), opacity .3s; pointer-events: none; }
+.m-btn-2 > .m-btn-2__label { position: relative; }
+@media (hover: hover) {
+  .m-btn-2:hover::before { opacity: 1; background-position: 100% 0; }
+  .m-btn-2:hover::after { inset: -4px; opacity: .55; }
+}
+
+.m-link {
+  color: inherit; text-decoration: none;
+  background-image: linear-gradient(90deg, currentColor 0 50%, var(--color-5) 70%, currentColor 90%);
+  background-size: 300% 1px; background-repeat: no-repeat; background-position: 0 100%;
+  padding-bottom: 2px;
+  transition: background-position .7s cubic-bezier(.2,.7,.2,1);
+}
+@media (hover: hover) { .m-link:hover { background-position: 100% 100%; } }
+
+.m-iconbtn {
+  position: relative; display: inline-grid; place-items: center; width: 44px; height: 44px; padding: 0;
+  border: 1px solid currentColor; border-radius: 50%; background: transparent; color: var(--color-3); cursor: pointer;
+}
+.m-iconbtn::before { content: ""; position: absolute; inset: 5px; border-radius: 50%; background: currentColor; opacity: .18; scale: 0; transition: scale .4s cubic-bezier(.2,.7,.2,1); }
+.m-iconbtn svg { position: relative; width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.5; }
+@media (hover: hover) { .m-iconbtn:hover::before { scale: 1; } }
+
+.m-ring {
+  display: grid; place-content: center; gap: 4px; aspect-ratio: 1; border-radius: 50%; text-align: center;
+  border: 1px solid color-mix(in srgb, var(--color-3) 65%, transparent);
+  color: var(--color-3);
+}
+.m-ring > .m-ring__time { font-family: var(--font-1); font-size: clamp(16px, 1.45vw, 21px); font-weight: 500; line-height: 1; letter-spacing: -.01em; }
+.m-ring > .m-ring__label { font-family: var(--font-1); font-size: clamp(11px, .95vw, 13px); font-weight: 400; line-height: 1.2; letter-spacing: 0; padding-inline: 10px; }
+
+.m-surface {
+  position: relative; color: var(--color-3);
+  background: color-mix(in srgb, var(--color-4) 32%, transparent);
+  border: 1px solid color-mix(in srgb, var(--color-3) 24%, transparent);
+}
+.m-surface::before, .m-surface::after { content: ""; position: absolute; background: color-mix(in srgb, var(--color-3) 80%, transparent); pointer-events: none; }
+.m-surface::before { top: 18px; right: 4px; width: 30px; height: 1px; }
+.m-surface::after { top: 4px; right: 18px; width: 1px; height: 30px; }
+
+.m-badge {
+  display: inline-flex; align-items: center; min-height: 26px; padding: 0 11px; border: 1px solid currentColor; border-radius: var(--radius-1);
+  font-family: var(--font-1); font-size: 12px; font-weight: 500; line-height: 1; letter-spacing: .02em; text-transform: none; font-style: normal; white-space: nowrap;
+}
+}
