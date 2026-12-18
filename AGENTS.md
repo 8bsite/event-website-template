@@ -20,7 +20,7 @@ Upload `index.html`, LICENSE and CREDITS.md; not this file, README.md, `previews
 - Korean text (온도 and the dish names) is marked lang="ko"; the font covers Latin and Hangul.
 - Colours and fonts are variables in `:root` (`data-8b-part="tokens"`): `--color-1` #6e0a1e (deep crimson page and slides), `--color-2` #c8102e (red slides and photo tint), `--color-3` #fcfafb (white text, buttons, light slides), `--color-4` #1c0509 (near-black slides), `--color-5` #ff5c7a (pink hot edge, hover sweeps), `--color-6` #d9331f (orange-red in gradients); body text needs 4.5:1 contrast.
 - With reduced motion the page must read in full.
-- Keep the header comment and `<meta name="generator">`. Keep the "Design: 8B" footer link unless the site owner asks to remove it.
+- Keep the header comment (its copyright notice is the one condition of the MIT license) and `<meta name="generator">`. Keep the "Design: 8B" footer link unless the site owner asks to remove it.
 
 ## Replace
 - `data-8b-placeholder` (og-image, favicon, email, phone, social): real value in, attribute out; no value, remove the row (no image: drop `og:image`, set `twitter:card` to `summary`).
